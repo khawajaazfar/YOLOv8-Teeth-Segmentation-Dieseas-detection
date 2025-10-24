@@ -1,1 +1,1 @@
-# YOLOv8-Teeth-Segmentation-Dieseas-detection
+# YOLOv8-Teeth-Segmentation
