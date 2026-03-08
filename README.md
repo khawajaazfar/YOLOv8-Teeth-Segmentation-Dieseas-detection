@@ -1,6 +1,6 @@
-# 🦷 Teeth Segmentation and Disease Detection using YOLOv12
+# 🦷 Teeth Segmentation and Disease Detection using YOLOv8
 
-A deep learning–based project for **automatic teeth disease detection** using **YOLOv12 (Ultralytics)**.  
+A deep learning–based project for **automatic teeth disease detection** using **YOLOv8 (Ultralytics)**.  
 This model identifies and localizes different dental issues directly from panoramic or intraoral X-ray images.  
 It provides a foundation for intelligent dental diagnostics and AI-assisted radiographic analysis.
 
@@ -10,7 +10,7 @@ It provides a foundation for intelligent dental diagnostics and AI-assisted radi
 
 This repository contains all the resources and implementation details for training, validating, and testing a YOLOv12 model for dental disease detection.
 
-- **Framework**: YOLOv12 (Ultralytics)
+- **Framework**: YOLOv8 (Ultralytics)
 - **Language**: Python
 - **Libraries**: OpenCV, PyTorch, NumPy, Matplotlib
 - **Goal**: Detect diseased teeth and classify dental conditions in X-ray images.
